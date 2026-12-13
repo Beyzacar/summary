@@ -1,4 +1,4 @@
-# ozetlee
+# summary
 
 A two-stage Python CLI tool that extracts transcripts, visually distinct screenshots, and OCR text from YouTube tutorial videos, then compiles structured Word (`.docx`) study guides.
 
