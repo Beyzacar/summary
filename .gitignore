@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Sensitive / Local files
+cookies.txt
+*.cookies
+.env
+
+# Unrelated / Temporary local scripts
+generate_out_04.py
+pegasus_hourly.py
+
+# Generated outputs
+*.docx
+veri_paketi.json
+notlar.json
+*.jpg
+*.png

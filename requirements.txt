@@ -1,0 +1,5 @@
+pillow
+youtube-transcript-api
+python-docx
+yt-dlp
+rapidocr-onnxruntime
